@@ -1,0 +1,11 @@
+{
+	"appId": "com.happyhostel.app",
+	"appName": "Happy Hostel",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": true
+	}
+}
